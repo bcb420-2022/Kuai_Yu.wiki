@@ -4,6 +4,12 @@
 ## Estimate Duration
 30 min
 # Procedures
+1. watch lecture video
+2. install docker on my own machine
 # Results
+## Docker
+* A container platform similar to the virtual machine but better
+* Allows you to create environments to run bioinformatics pipeline
+* Test modification to pipeline without disrupting current set up
 # Conclusion
 
