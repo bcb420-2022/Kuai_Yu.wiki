@@ -12,6 +12,12 @@
 * Allows you to create environments to run bioinformatics pipeline
 * Test modification to pipeline without disrupting current set up
 * Do not need to install operating system for virtual machine
+### Bioc
+* Build on Rocker -> (docker of R)
+## Container
+* Instance of an image
+* Can be multiple containers derived from the same image
+* Image is container blueprint
 
 # Conclusion
 
