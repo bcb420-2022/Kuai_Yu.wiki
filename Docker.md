@@ -11,5 +11,7 @@
 * A container platform similar to the virtual machine but better
 * Allows you to create environments to run bioinformatics pipeline
 * Test modification to pipeline without disrupting current set up
+* Do not need to install operating system for virtual machine
+
 # Conclusion
 
