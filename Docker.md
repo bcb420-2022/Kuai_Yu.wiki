@@ -21,11 +21,11 @@
 ## Dockerfile
 * A description of everything that is needed for the image
 * A set of commands to create the image
-** FROM - which OS to start from
-** RUN - execute a given command
-** COPY - copy local files into new container
-** CMD - specify default parameters for the container
-** ENTRYPOINT - specify scripts to be run at image creation
+    * FROM - which OS to start from
+    * RUN - execute a given command
+    * COPY - copy local files into new container
+    * CMD - specify default parameters for the container
+    * ENTRYPOINT - specify scripts to be run at image creation
 
 # Conclusion
 
