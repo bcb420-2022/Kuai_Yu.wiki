@@ -5,6 +5,8 @@ My email: kuai.yu@mail.utoronto.ca
 # Journal
 Journal entry 0.1 [Data Integration](https://github.com/bcb420-2022/Kuai_Yu/wiki/DataIntegration)
 
+Journal entry 0.2 [Expression Analysis](https://github.com/bcb420-2022/Kuai_Yu/wiki/ExpressionAnalysis)
+
 Journal entry 1 [Docker](https://github.com/bcb420-2022/Kuai_Yu/wiki/Docker)
 
 # Assignments
