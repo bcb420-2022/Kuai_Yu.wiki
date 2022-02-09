@@ -1,5 +1,3 @@
-# Data integration
-
 # Objective
 
 - learn database integration and how the NCBI and the EBI address this;
