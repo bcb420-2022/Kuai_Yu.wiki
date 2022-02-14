@@ -1,6 +1,7 @@
 # Objectives:
 
 - Select dataset and do initial processing
+- Read paper
 
 ## Time
 
