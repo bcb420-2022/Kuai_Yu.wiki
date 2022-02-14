@@ -8,5 +8,4 @@
 - actual:
 
 # Procedures
-- Select initial dataset:
-[GSE152323](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323)
+- Select initial dataset: [GSE152323](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323)
