@@ -15,7 +15,7 @@
 
 ## Map
 - Map ensembl ID to HUGO symbols
-- 
+- 346 unmapped genes
 ## Normalize
 
 # Result
