@@ -14,11 +14,13 @@
 ## Assess
 
 ## Map
-- Clean the data and map to HUGO symbols
-
+- Map ensembl ID to HUGO symbols
+- 
 ## Normalize
 
+# Result
 # Conclusion
+
 
 # Reference
 
