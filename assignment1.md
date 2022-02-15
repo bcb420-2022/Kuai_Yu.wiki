@@ -12,15 +12,16 @@
 ## Download data
 - Select initial dataset: [GSE152323](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323)
 ## Assess
-
+- Observe data using boxplots and density plots
 ## Map
 - Map ensembl ID to HUGO symbols
 - 346 unmapped genes
 ## Normalize
-
+- Use TMM for normalization
 # Result
+- 13526 out of 56632 are genes are saved
 # Conclusion
-
+- Finished data download, clean and normalization
 
 # Reference
 Li, X.L., Lu, X., Parvathaneni, S., Bilke, S., Zhang, H., Thangavel, S., Vindigni, A., Hara, T., Zhu, Y., Meltzer, P.S., Lal, A., Sharma, S., 2014. Identification of RECQ1-regulated transcriptome uncovers a role of RECQ1 in regulation of cancer cell migration and invasion. Cell Cycle 13, 2431–2445.. doi:10.4161/cc.29419
