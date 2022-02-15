@@ -16,6 +16,8 @@
 ## Map
 - Map ensembl ID to HUGO symbols
 - 346 unmapped genes
+> most of them are deprecated
+> use their ensemble ID as symbols
 ## Normalize
 - Use TMM for normalization
 # Result
