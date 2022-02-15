@@ -9,5 +9,16 @@
 - actual:
 
 # Procedures
+## Download data
 - Select initial dataset: [GSE152323](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323)
+## Assess
+
+## Map
 - Clean the data and map to HUGO symbols
+
+## Normalize
+
+# Conclusion
+
+# Reference
+
