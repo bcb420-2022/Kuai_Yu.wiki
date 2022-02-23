@@ -9,6 +9,8 @@ Journal entry 0.2 [Expression Analysis](https://github.com/bcb420-2022/Kuai_Yu/w
 
 Journal entry 1 [Docker](https://github.com/bcb420-2022/Kuai_Yu/wiki/Docker)
 
+Journal entry 2 [GENCODE](https://github.com/bcb420-2022/Kuai_Yu/wiki/Genecode)
+
 # Assignments
 [Assignment 1](https://github.com/bcb420-2022/Kuai_Yu/wiki/assignment1)
 
