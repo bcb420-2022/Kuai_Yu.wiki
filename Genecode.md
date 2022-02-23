@@ -1,5 +1,13 @@
 # When was it published? Was it published?
 
-GENECODE was published in September 2012.
+GENECODE was first released on April 29 2005, while the paper was published on Aug 7, 2006.
+
 # How is it released? What identifiers does it use?
+
+
+
 # What sort of information does it offer us?
+
+
+# Reference
+Harrow, J., Denoeud, F., Frankish, A., Reymond, A., Chen, C.-K., Chrast, J., Lagarde, J., Gilbert, J.G., Storey, R., Swarbreck, D., Rossier, C., Ucla, C., Hubbard, T., Antonarakis, S.E., Guigo, R., 2006. None. Genome Biology 7, S4.. doi:10.1186/gb-2006-7-s1-s4
