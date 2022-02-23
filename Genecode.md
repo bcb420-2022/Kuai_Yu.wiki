@@ -4,7 +4,7 @@ GENECODE was first released on April 29 2005, while the paper was published on A
 
 # How is it released? What identifiers does it use?
 
-
+It uses identifiers including HGNC, Havana, Ensembl (gene, transcript, exon, translation) ids
 
 # What sort of information does it offer us?
 
