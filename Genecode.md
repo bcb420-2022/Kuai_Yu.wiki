@@ -16,7 +16,7 @@ This annotation is constantly updated. The latest update was in December, 2021
 [https://www.gencodegenes.org/human/](https://www.gencodegenes.org/human/)
 
 ## How is the data formatted and released? Does it exist in some sort of standard file format?
-Gencode offers annotation in human genomes with high accuracy based on biological evidence. These annotations are made by merging manual annotation by the Ensembl-Havana team and the Ensembl-genebuild automated gene annotation. It provides annotation files in GTF and GFF3 formats, fasta and metadate files on genomic regions
+These annotations are made by merging manual annotation by the Ensembl-Havana team and the Ensembl-genebuild automated gene annotation. It provides annotation files in GTF and GFF3 formats, fasta and metadate files on genomic regions
 
 ## What identifiers are associated with these annotations?
 
