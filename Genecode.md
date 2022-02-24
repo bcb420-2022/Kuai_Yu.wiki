@@ -10,8 +10,10 @@
 GENECODE was first released on April 29 2005, while the paper was published on Aug 7, 2006.
 
 ## Is this annotation set updated regularly or is it a static source?
+This annotation is constantly updated
 
 ## Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+[https://www.gencodegenes.org/human/](https://www.gencodegenes.org/human/)
 
 ## How is the data formatted and released? Does it exist in some sort of standard file format?
 Gencode offers annotation in human genomes with high accuracy based on biological evidence. These annotations are made by merging manual annotation by the Ensembl-Havana team and the Ensembl-genebuild automated gene annotation. It provides annotation files in GTF and GFF3 formats, fasta and metadate files on genomic regions
