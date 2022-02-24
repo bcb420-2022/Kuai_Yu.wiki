@@ -1,8 +1,6 @@
 
 ## What sort of data is it? What sort of information does it offer us?
- 
- 
- 
+ Gencode offers annotation in human genomes with high accuracy based on biological evidence. 
   
 
 ## When and where was it published? When was it published? Was it published?
