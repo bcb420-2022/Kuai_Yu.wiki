@@ -10,7 +10,7 @@
 GENECODE was first released on April 29 2005, while the paper was published on Aug 7, 2006.
 
 ## Is this annotation set updated regularly or is it a static source?
-This annotation is constantly updated
+This annotation is constantly updated. The latest update was in December, 2021
 
 ## Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 [https://www.gencodegenes.org/human/](https://www.gencodegenes.org/human/)
