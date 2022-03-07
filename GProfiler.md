@@ -34,6 +34,16 @@ Immunes system REAC:R-HSA-168256 in Reactome: 218
 TYROBP causal network in microglia WP:WP3945 in WikiPathways: 27
 
 ### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+Yes. 
+
+The top terms are now:
+
+antigen processing and presentation GO:0019882 in GO:Biological Pathways
+
+Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell REAC:R-HSA-19 in Reactome
+
+63286277806TYROBP causal network in microglia WP:WP3945 in WikiPathways
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
