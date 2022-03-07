@@ -5,7 +5,7 @@
 # Procedures
 1. Work through questions in the handout
 # Results
-#### What is the top term returned in each data source?
+### What is the top term returned in each data source?
 The top terms are:
 
 Immune system process GO:0002376 in GO:Biological process
@@ -16,7 +16,7 @@ TYROBP causal network in microglia WP:WP3945 in WikiPathways
 
 
 
-#### How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+### How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 
 Immune system process GO:0002376: 2748
 
@@ -25,10 +25,10 @@ Immunes system REAC:R-HSA-168256 in Reactome: 2041
 TYROBP causal network in microglia WP:WP3945 in WikiPathways: 63
 
 
-#### How many genes from our query are found in the above genesets?
-#### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-#### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-#### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+### How many genes from our query are found in the above genesets?
+### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
 
 # Conclusion
