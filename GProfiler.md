@@ -1,7 +1,8 @@
 # Objective
 * Complet homework about G:Profiler
-## Estimate Duration
-30 min
+## Duration
+Estimate: 30 min
+Actual: 40 min
 # Procedures
 1. Work through questions in the handout
 # Results
@@ -60,5 +61,5 @@ Homework is finished
 Gain skills in reading results from g:Profiler
 
 # Reference
-
+Chen, G.M., Kannan, L., Geistlinger, L., Kofia, V., Safikhani, Z., Gendoo, D.M.A., Parmigiani, G., Birrer, M., Haibe-Kains, B., Waldron, L., 2018. Consensus on Molecular Subtypes of High-Grade Serous Ovarian Carcinoma. Clinical Cancer Research 24, 5037–5047.. doi:10.1158/1078-0432.ccr-18-0784
 
