@@ -45,9 +45,20 @@ Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell REAC:R-
 
 63286277806TYROBP causal network in microglia WP:WP3945 in WikiPathways
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
+I think it is the chemokine expression in the immunoreactive subtype due to immunes stands out in the enrichment analysis
+### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+Yes. There are 
+1. response to stimulus GO:0050896
+2. response to stressGO:0006950
+3. cellular response to stimulus GO:0051716
+4. positive regulation of biological process GO:0048518
 
 # Conclusion
+Homework is finished
+
+Gain skills in reading results from g:Profiler
+
+# Reference
 
 
