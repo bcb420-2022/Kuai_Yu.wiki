@@ -15,5 +15,6 @@ Journal entry 3 [G:Profiler](https://github.com/bcb420-2022/Kuai_Yu/wiki/GProfil
 
 # Assignments
 [Assignment 1](https://github.com/bcb420-2022/Kuai_Yu/wiki/assignment1)
+[Assignment 2](https://github.com/bcb420-2022/Kuai_Yu/wiki/assignment2)
 
 # insights
