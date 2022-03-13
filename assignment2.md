@@ -23,7 +23,7 @@ The second one is esr1 knockdown vs control
 
 ### Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
 
-Then I use Benjamini & Hochberg (fdr) for multiple hypothesis testing in `togTags`.
+Then I use Benjamini & Hochberg (fdr) for multiple hypothesis testing in `topTags`.
 
 As a result, 46 genes passed in recq1 knockdown vs control,
 
