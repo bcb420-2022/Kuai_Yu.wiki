@@ -9,7 +9,7 @@
 - actual: 
 
 # Procedures
-### Get data from a1
+## Differential Gene Expression
 ### Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
 I perform two differential gene expression analysis.
 * I use Quasi liklihood model for differential expression analysis since it is recommended for bulk rna-seq data
@@ -33,6 +33,16 @@ As a result, 46 genes passed in recq1 knockdown vs control,
 Then I display the them in MA Plot 
 
 ### Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
+
+## Differential Gene Expression
+### 1. Which method did you choose and why?
+### 2. What annotation data did you use and why? What version of the annotation are you using?
+### 3. How many genesets were returned with what thresholds?
+### 4. Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
+
+- Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
+
+- If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
 
 # Result
 
