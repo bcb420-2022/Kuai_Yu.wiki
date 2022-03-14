@@ -34,9 +34,14 @@ Then I display the them in MA Plot
 
 ### Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
 
-## Differential Gene Expression
+## Thresholded over-representation analysis
 ### 1. Which method did you choose and why?
+
+Use g:profiler since it performs functional enrichment analysis.
+
 ### 2. What annotation data did you use and why? What version of the annotation are you using?
+
+Use Reactome, WikiPathways
 ### 3. How many genesets were returned with what thresholds?
 ### 4. Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
 
