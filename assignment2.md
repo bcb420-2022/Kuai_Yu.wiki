@@ -38,19 +38,12 @@ Then I display the them in Volano Plot
 ### Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
 
 ## Thresholded over-representation analysis
-### 1. Which method did you choose and why?
 
 Use g:profiler since it performs functional enrichment analysis.
 
-### 2. What annotation data did you use and why?
-
-Use Reactome, WikiPathways
+and Use Reactome, WikiPathways for annotation data
 ### 3. How many genesets were returned with what thresholds?
 ### 4. Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
-
-- Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
-
-- If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
 
 # Result
 
