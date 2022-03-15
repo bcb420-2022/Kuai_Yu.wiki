@@ -58,7 +58,11 @@ ESR1 vs CTL:
 
 * fdr< 0.05: 1160
 
-Genesets: Extra-nuclear estrogen signaling, Mammary gland development pathway, ESR-mediated signaling 
+Genesets: 
+* Extra-nuclear estrogen signaling, 
+* Mammary gland development pathway, 
+* ESR-mediated signaling 
+
 These gene sets are found in downregulation for both RECQ1 vs CTL and ESR1 vs CTL
 
 # Conclusion
