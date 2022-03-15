@@ -87,6 +87,7 @@ Consortium, Gene Ontology. 2004. “The Gene Ontology (GO) Database and Informat
 Fabregat, Antonio, Steven Jupe, Lisa Matthews, Konstantinos Sidiropoulos, Marc Gillespie, Phani Garapati, Robin Haw, et al. 2018. “The Reactome Pathway Knowledgebase.” Nucleic Acids Research 46 (D1): D649–55.
 
 Klos, Kathy LE, Eric Boerwinkle, Robert E Ferrell, Stephen T Turner, and Alanna C Morrison. 2008. “Esr1 Polymorphism Is Associated with Plasma Lipid and Apolipoprotein Levels in Caucasians of the Rochester Family Heart Study* s⃞.” Journal of Lipid Research 49 (8): 1701–6.
+
 Lu, Xing, Christophe E Redon, Wei Tang, Swetha Parvathaneni, Bayan Bokhari, Subrata Debnath, Xiao Ling Li, et al. 2021. “Genome-Wide Analysis Unveils DNA Helicase Recq1 as a Regulator of Estrogen Response Pathway in Breast Cancer Cells.” Molecular and Cellular Biology 41 (4): e00515–20.
 
 Martens, Marvin, Ammar Ammar, Anders Riutta, Andra Waagmeester, Denise N Slenter, Kristina Hanspers, Ryan A. Miller, et al. 2021. “WikiPathways: Connecting Communities.” Nucleic Acids Research 49 (D1): D613–21.
