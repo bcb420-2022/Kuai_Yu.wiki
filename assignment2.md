@@ -48,7 +48,19 @@ and Use Reactome, WikiPathways for annotation data
 # Result
 
 # Conclusion
-
+This over-representation results support the conclusion discussed in the original
+paper. In the original paper, author states that RECQ1 regulates ERa signalling.
+Here, in my analysis, ESR-mediated signaling is down-regulated when RECQ1 is 
+knocked down. Since ESR1 encodes ERa, we have evidence to say RECQ1 regulates 
+ERa signalling. What's more, author also points out that RECQ1 depletion 
+causes downregulation of gene sets associated with estrogen
+response. In my analysis, Extra-nuclear estrogen signaling and Mammary gland 
+development pathway is down-regulated when RECQ1 is knocked down. This provides 
+another supporting evidence for relation between RECQ1 and estrogen. Also, author
+states that many genes downregulated in ESR1 knockdown are not downregulated in
+RECQ1 knockdown since RECQ1 could regulate only parts of ERa targets. This is also
+observed in my analysis. They share many of the pathways like Mammary gland 
+development pathway, but ESR1 knockdown has far more downregulated genesets. 
 
 # Reference
 Benjamini, Yoav, and Yosef Hochberg. 1995. “Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing.” Journal of the Royal Statistical Society: Series B (Methodological) 57 (1): 289–300.
