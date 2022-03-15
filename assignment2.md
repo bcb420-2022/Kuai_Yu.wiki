@@ -35,15 +35,15 @@ As a result, 46 genes passed in recq1 knockdown vs control,
 ###  Show the amount of differentially expressed genes using an Volano Plot 
 Then I display the them in Volano Plot 
 
-### Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
+### Visualize your top hits using a heatmap
+Use ComplexHeatmap to visualize RECQ1vsCTL and ESR1vsCTL
 
 ## Thresholded over-representation analysis
+
 
 Use g:profiler since it performs functional enrichment analysis.
 
 and Use Reactome, WikiPathways for annotation data
-### 3. How many genesets were returned with what thresholds?
-### 4. Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
 
 # Result
 
