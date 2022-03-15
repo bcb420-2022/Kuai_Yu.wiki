@@ -6,7 +6,7 @@
 ## Time
 
 - expected: 8hr
-- actual: 
+- actual: 10hr
 
 # Procedures
 ## Differential Gene Expression
