@@ -48,15 +48,15 @@ and Use Reactome, WikiPathways for annotation data
 # Result
 RECQ1 vs CTL:
 
-pvalue< 0.05: 553
+* pvalue< 0.05: 553
 
-fdr< 0.05: 46
+* fdr< 0.05: 46
 
 ESR1 vs CTL:
 
-pvalue< 0.05: 2284
+* pvalue< 0.05: 2284
 
-fdr< 0.05: 1160
+* fdr< 0.05: 1160
 
 Genesets: Extra-nuclear estrogen signaling, Mammary gland development pathway, ESR-mediated signaling 
 These gene sets are found in downregulation for both RECQ1 vs CTL and ESR1 vs CTL
