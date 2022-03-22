@@ -13,6 +13,8 @@ Journal entry 2 [GENCODE](https://github.com/bcb420-2022/Kuai_Yu/wiki/Genecode)
 
 Journal entry 3 [G:Profiler](https://github.com/bcb420-2022/Kuai_Yu/wiki/GProfiler)
 
+Journal entry 4 [GSEA](https://github.com/bcb420-2022/Kuai_Yu/wiki/GSEA)
+
 # Assignments
 [Assignment 1](https://github.com/bcb420-2022/Kuai_Yu/wiki/assignment1)
 
