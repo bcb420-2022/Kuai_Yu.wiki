@@ -2,7 +2,8 @@
 * Complete homework about GSEA
 ## Duration
 Estimate: 30 min
-Actual: 
+
+Actual: 30 min
 # Procedures
 1. Download and install GSEA 
 2. Load Data using GSEA
