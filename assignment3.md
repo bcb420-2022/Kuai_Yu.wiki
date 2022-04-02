@@ -18,7 +18,7 @@
 ### 
 ## Visualize your Gene set Enrichment Analysis in Cytoscape
 
-##  (Links to an external site.)Interpretation and detailed view of results
+## Interpretation and detailed view of results
 
 # Result
 
