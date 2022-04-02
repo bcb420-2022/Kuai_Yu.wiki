@@ -20,4 +20,6 @@ Journal entry 4 [GSEA](https://github.com/bcb420-2022/Kuai_Yu/wiki/GSEA)
 
 [Assignment 2](https://github.com/bcb420-2022/Kuai_Yu/wiki/assignment2)
 
+[Assignment 3](https://github.com/bcb420-2022/Kuai_Yu/wiki/assignment3)
+
 # insights
