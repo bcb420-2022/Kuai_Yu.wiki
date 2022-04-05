@@ -4,7 +4,7 @@
 ## Time
 
 - expected: 8hr
-- actual: 
+- actual: 8hr
 
 # Procedures
 ## Non-thresholded Gene set Enrichment Analysis
@@ -14,18 +14,32 @@
 Then I check with rnk file standard, realizing that, in rank field, each field is separated with tab. Thus, we need to put `sep = "\t"` in the `write.table`'s argument.
 
 
-### 
+### Run GSEA
+I use GSEA(version 4.2.3) for Non-thresholded Gene set Enrichment Analysis with the following
+parameters
 
+* Number of permutation: 1000
+* Max size: 500
+* Min size: 15
 
-###  
-### 
+Geneset: I use Reactome downloaded from gprofiler. 
+
 ## Visualize your Gene set Enrichment Analysis in Cytoscape
-
+Use result from GSEA to run enrichment map
+For ESR1 vs CTL, there are 50 nodes and 406 edges, for RECQ1 vs CTL, there are 273 nodes and 6469 edges
+They are both run with p-value cutoff of 0.05 and combined 50% similarity coefficient with a cutoff of 0.375.
 ## Interpretation and detailed view of results
 
 # Result
+The enrichment result support conclusion discussed in the original paper. The
+original paper discuss that both ESR1 and RECQ1 knockdown lead to deregulation
+of estrogen pathways. The same is  observed in both this enrichment result and 
+A2.
 
+The srebf and srebp cholesterol are downregulated, while there are evidence showing that variation of ESR1 influence HDL-cholesterol.
+Also, we found RECQ1 knockdown leads to upregulation of repair synthesis, and there are also evidence that
+showing the RECQ1 is deeply involved in DNA repair
 
 # Conclusion
-
+A3 is finished
 # Reference
