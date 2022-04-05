@@ -50,9 +50,14 @@ showing the RECQ1 is deeply involved in DNA repair
 A3 is finished
 # Reference
 Fabregat, Antonio, Steven Jupe, Lisa Matthews, Konstantinos Sidiropoulos, Marc Gillespie, Phani Garapati, Robin Haw, et al. 2018. “The Reactome Pathway Knowledgebase.” Nucleic Acids Research 46 (D1): D649–55.
+
 Jeong, Jae Heon, Jae Won Yun, Ha Young Kim, Chan Yeong Heo, and Sejoon Lee. 2021. “Elucidation of Novel Therapeutic Targets for Breast Cancer with Esr1-Ccdc170 Fusion.” Journal of Clinical Medicine 10 (4): 582.
+
 Klos, Kathy LE, Eric Boerwinkle, Robert E Ferrell, Stephen T Turner, and Alanna C Morrison. 2008. “Esr1 Polymorphism Is Associated with Plasma Lipid and Apolipoprotein Levels in Caucasians of the Rochester Family Heart Study* s⃞.” Journal of Lipid Research 49 (8): 1701–6.
 Kucera, Mike, Ruth Isserlin, Arkady Arkhangorodsky, and Gary D Bader. 2016. “AutoAnnotate: A Cytoscape App for Summarizing Networks with Semantic Annotations.” F1000Research 5.
+
 Lu, Xing, Christophe E Redon, Wei Tang, Swetha Parvathaneni, Bayan Bokhari, Subrata Debnath, Xiao Ling Li, et al. 2021. “Genome-Wide Analysis Unveils DNA Helicase Recq1 as a Regulator of Estrogen Response Pathway in Breast Cancer Cells.” Molecular and Cellular Biology 41 (4): e00515–20.
+
 Reimand, Jüri, Tambet Arak, Priit Adler, Liis Kolberg, Sulev Reisberg, Hedi Peterson, and Jaak Vilo. 2016. “G: Profiler—a Web Server for Functional Interpretation of Gene Lists (2016 Update).” Nucleic Acids Research 44 (W1): W83–89.
+
 Wishart, David S, Yannick D Feunang, An C Guo, Elvis J Lo, Ana Marcu, Jason R Grant, Tanvir Sajed, et al. 2018. “DrugBank 5.0: A Major Update to the DrugBank Database for 2018.” Nucleic Acids Research 46 (D1): D1074–82.
