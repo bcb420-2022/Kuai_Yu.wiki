@@ -28,7 +28,7 @@ Geneset: I use Reactome downloaded from gprofiler.
 Use result from GSEA to run enrichment map
 For ESR1 vs CTL, there are 50 nodes and 406 edges, for RECQ1 vs CTL, there are 273 nodes and 6469 edges
 They are both run with p-value cutoff of 0.05 and combined 50% similarity coefficient with a cutoff of 0.375.
-## Interpretation and detailed view of results
+
 
 ## Add a post analysis to your main network using specific transcription factors, microRNAs or drugs
 
