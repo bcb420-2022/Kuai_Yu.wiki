@@ -30,6 +30,12 @@ For ESR1 vs CTL, there are 50 nodes and 406 edges, for RECQ1 vs CTL, there are 2
 They are both run with p-value cutoff of 0.05 and combined 50% similarity coefficient with a cutoff of 0.375.
 ## Interpretation and detailed view of results
 
+## Add a post analysis to your main network using specific transcription factors, microRNAs or drugs
+
+I use drugbank dataset from BaderLab to run the post analysis.
+In the research by Jae Heon Jeong et al., palbociclib, alpelisib, ribociclib, dexamethasone, checkpoint kinase inhibitor AXD 7762, irinotecan, milademetan tosylate, R05045337, cisplatin, prexasertib, and olaparib are promising
+drug candidates for ESR1.
+
 # Result
 The enrichment result support conclusion discussed in the original paper. The
 original paper discuss that both ESR1 and RECQ1 knockdown lead to deregulation
